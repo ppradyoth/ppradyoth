@@ -58,8 +58,10 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>16 LLM missions + 30 agentic missions</strong>, with attacker and defender tracks</li>
         <li><strong>Defense replay and legitimate-task controls</strong> in the Agentic Security Lab</li>
         <li><strong>Free default practice</strong> without signup or an API key. Ranked runs require sign-in. Live-model grading is optional</li>
+        <li><strong>74+ GitHub stars</strong>, recommended on X alongside Microsoft's AI Red Teaming Playground Labs</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/prompt-injection-ctf?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Next.js-16-111111?style=flat-square&logo=next.js" alt="Next.js" />
         <img src="https://img.shields.io/badge/Tailwind-v4-0e75b6?style=flat-square&logo=tailwindcss" alt="Tailwind" />
         <img src="https://img.shields.io/badge/Security-OWASP_LLM_%26_Agentic-cc2200?style=flat-square" alt="OWASP LLM and Agentic" />
@@ -206,11 +208,11 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
 <h3 align="left">Open Source</h3>
 
 <!-- OPENSYNC_START -->
-**[prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf)** (⭐ 12) — 46 AI security missions: 16 covering the OWASP LLM Top 10 (2025) and 30 covering the OWASP Agentic Top 10 (2026). Attack, inspect defenses, and replay controls. Default practice needs no signup or API key. Ranked runs require sign-in.
+**[prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf)** (⭐ 74) — 46 AI security missions: 16 covering the OWASP LLM Top 10 (2025) and 30 covering the OWASP Agentic Top 10 (2026). Attack, inspect defenses, and replay controls. Default practice needs no signup or API key. Ranked runs require sign-in.
 
 **[AgentInjectionBench](https://github.com/ppradyoth/AgentInjectionBench)** (⭐ 4) — 182 public synthetic cases: 142 attacks and 40 benign controls across 7 attack categories. Evaluate generated tool calls, arguments, and canary disclosures against explicit execution contracts, with saved traces and dataset fingerprints.
 
-**[ai-security-resources](https://github.com/ppradyoth/ai-security-resources)** (⭐ 4) — AI red-teaming tools, research, practical labs, and 7/30/100-day learning paths. Includes agent security, model scanning, standards, interview prep, and public attack taxonomies.
+**[ai-security-resources](https://github.com/ppradyoth/ai-security-resources)** (⭐ 5) — AI red-teaming tools, research, practical labs, and 7/30/100-day learning paths. Includes agent security, model scanning, standards, interview prep, and public attack taxonomies.
 
 **[weighted-safety-refusal](https://github.com/ppradyoth/weighted-safety-refusal)** (⭐ 1) — Reference-free, severity-weighted evaluation of harmful refusal and matched benign compliance. Combines both axes into a calibrated safety score so refusing everything earns zero.
 

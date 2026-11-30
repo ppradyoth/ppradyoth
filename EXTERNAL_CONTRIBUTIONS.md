@@ -129,4 +129,4 @@ _Updated on 2026-09-15 · Sources: GitHub contribution calendar (2020–2026), c
 | [IEEEBLRSECTION/iam-to-prompt-injection](https://github.com/IEEEBLRSECTION/iam-to-prompt-injection) | [#2 — Tighten two AWS details in the trace lab](https://github.com/IEEEBLRSECTION/iam-to-prompt-injection/pull/2) | HTML | ✅ Merged | 2026-11-21 |
 | [IEEEBLRSECTION/iam-to-prompt-injection](https://github.com/IEEEBLRSECTION/iam-to-prompt-injection) | [#1 — Rework deck into a 41-slide student lecture](https://github.com/IEEEBLRSECTION/iam-to-prompt-injection/pull/1) | HTML | ✅ Merged | 2026-11-21 |
 
-_Generated on 2026-11-23 · Sources: GitHub contribution calendar (2020–2026), collaborator API, PR history per repo_
+_Generated on 2026-11-30 · Sources: GitHub contribution calendar (2020–2026), collaborator API, PR history per repo_

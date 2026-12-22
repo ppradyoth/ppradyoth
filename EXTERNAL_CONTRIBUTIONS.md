@@ -12,6 +12,7 @@ All repositories outside my account (ppradyoth) where I appear as a contributor 
 |---|---|---|---|---|
 | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | [#2254 — fix(analyzer): omitted deny_list_score in YAML registry now defaults to 1.0](https://github.com/data-privacy-stack/presidio/pull/2254) | Python | 10,852 | 2026-09-15 |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [#9402 — fix(eval): preserve all distinct CallApiFunction providers in combineConfigs](https://github.com/promptfoo/promptfoo/pull/9402) | TypeScript | 24,674 | 2026-05-24 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1790 — feat(cli): structured exit codes for improper exit](https://github.com/NVIDIA/garak/pull/1790) | Python | 9,077 | 2026-12-22 |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1794 — fix(evaluators): inline score_to_defcon in get_z_rating](https://github.com/NVIDIA/garak/pull/1794) | Python | 9,077 | 2026-05-27 |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1791 — test(config): regression guard for config_files dedup](https://github.com/NVIDIA/garak/pull/1791) | Python | 9,077 | 2026-05-27 |
 
@@ -38,7 +39,7 @@ All repositories outside my account (ppradyoth) where I appear as a contributor 
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1794 — fix(evaluators): inline score_to_defcon in get_z_rating](https://github.com/NVIDIA/garak/pull/1794) | Python | 9,077 | ✅ Merged | 2026-05-27 | — |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1793 — fix(lint): tune pylintrc and fix violations across core modules](https://github.com/NVIDIA/garak/pull/1793) | Python | 9,077 | 🔁 Open | 2026-05-22 | — |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1791 — test(config): regression guard for config_files dedup](https://github.com/NVIDIA/garak/pull/1791) | Python | 9,077 | ✅ Merged | 2026-05-27 | — |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1790 — feat(cli): structured exit codes for improper exit](https://github.com/NVIDIA/garak/pull/1790) | Python | 9,077 | 🔁 Open | 2026-05-22 | — |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#1790 — feat(cli): structured exit codes for improper exit](https://github.com/NVIDIA/garak/pull/1790) | Python | 9,077 | ✅ Merged | 2026-12-22 | — |
 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [#1590 — fix(skills): add normalize_skill_files() helper and document path naming convention](https://github.com/anthropics/anthropic-sdk-python/pull/1590) | Python | 3,870 | ❌ Closed | 2026-05-22 | Maintainer preferred fixing the validation message and docs at the API level over a client-side re-rooting helper, to avoid masking genuine path mistakes. |
 
 ---

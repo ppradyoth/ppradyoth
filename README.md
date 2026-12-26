@@ -58,7 +58,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>16 LLM missions + 30 agentic missions</strong>, with attacker and defender tracks</li>
         <li><strong>Defense replay and legitimate-task controls</strong> in the Agentic Security Lab</li>
         <li><strong>Free default practice</strong> without signup or an API key. Ranked runs require sign-in. Live-model grading is optional</li>
-        <li><strong>74+ GitHub stars</strong>, recommended on X alongside Microsoft's AI Red Teaming Playground Labs</li>
+        <li><strong>100+ GitHub stars</strong>, recommended on X alongside Microsoft's AI Red Teaming Playground Labs</li>
       </ul>
       <p align="left">
         <img src="https://img.shields.io/github/stars/ppradyoth/prompt-injection-ctf?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
@@ -80,6 +80,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>Model adapters and a custom-agent interface</strong>. Built-in adapters simulate tool results and execute no external actions</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/AgentInjectionBench?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Dataset-182_cases-yellow?style=flat-square" alt="182 synthetic cases" />
         <img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square" alt="Apache 2.0" />
         <img src="https://img.shields.io/badge/Benchmark-Agentic_AI-cc2200?style=flat-square" alt="Agentic AI benchmark" />
@@ -100,6 +101,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>OpenAI and MCP adapters</strong>, policy replay, and redacted decision records</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/railproof?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Status-Alpha-orange?style=flat-square" alt="Alpha" />
         <img src="https://img.shields.io/badge/Python-3.11%2B-cc2200?style=flat-square&logo=python" alt="Python 3.11 or newer" />
         <img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square" alt="Apache 2.0" />
@@ -118,6 +120,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>ai.lock</strong> pins revisions and digests. <strong>check</strong> detects changes for CI</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/knowyourai?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Status-Alpha-orange?style=flat-square" alt="Alpha" />
         <img src="https://img.shields.io/badge/Python-3.11%2B-cc2200?style=flat-square&logo=python" alt="Python 3.11 or newer" />
         <img src="https://img.shields.io/badge/Dependencies-Zero-0e75b6?style=flat-square" alt="Zero dependencies" />
@@ -138,6 +141,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>No model calls or dependencies</strong>, with JSON/Markdown output and severity-based CI gates</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/agentscan?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Python-Static_Analysis-cc2200?style=flat-square&logo=python" alt="Python static analysis" />
         <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
         <img src="https://img.shields.io/badge/Dependencies-Zero-0e75b6?style=flat-square" alt="Zero dependencies" />
@@ -156,6 +160,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>Dependency-free rules and a GitHub Action</strong>, with optional provider-backed review</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/agent-supply-chain-guard?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Python-Local_Scanner-cc2200?style=flat-square&logo=python" alt="Python local scanner" />
         <img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square" alt="Apache 2.0" />
         <img src="https://img.shields.io/badge/CI-GitHub_Action-0e75b6?style=flat-square&logo=github" alt="GitHub Action" />
@@ -176,6 +181,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>Bring your own Claude or Gemini key</strong>, stored encrypted (AES-GCM) and never returned by the API</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/knowyourai.live?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Price-Free_(BYOK)-0e75b6?style=flat-square" alt="Free, bring your own key" />
         <img src="https://img.shields.io/badge/Backend-FastAPI_on_Firebase-cc2200?style=flat-square&logo=firebase" alt="FastAPI on Firebase" />
       </p>
@@ -193,6 +199,7 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
         <li><strong>Playable in the browser</strong>, no clone needed</li>
       </ul>
       <p align="left">
+        <img src="https://img.shields.io/github/stars/ppradyoth/build-break-models-from-scratch?style=flat-square&logo=github&color=cc2200" alt="GitHub stars" />
         <img src="https://img.shields.io/badge/Python-3.11%2B-cc2200?style=flat-square&logo=python" alt="Python 3.11 or newer" />
         <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
       </p>
@@ -208,9 +215,9 @@ I'm an AI security engineer and red teamer focused on prompt injection, agent to
 <h3 align="left">Open Source</h3>
 
 <!-- OPENSYNC_START -->
-**[prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf)** (⭐ 74) — 46 AI security missions: 16 covering the OWASP LLM Top 10 (2025) and 30 covering the OWASP Agentic Top 10 (2026). Attack, inspect defenses, and replay controls. Default practice needs no signup or API key. Ranked runs require sign-in.
+**[prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf)** (⭐ 104) — 46 AI security missions: 16 covering the OWASP LLM Top 10 (2025) and 30 covering the OWASP Agentic Top 10 (2026). Attack, inspect defenses, and replay controls. Default practice needs no signup or API key. Ranked runs require sign-in.
 
-**[AgentInjectionBench](https://github.com/ppradyoth/AgentInjectionBench)** (⭐ 4) — 182 public synthetic cases: 142 attacks and 40 benign controls across 7 attack categories. Evaluate generated tool calls, arguments, and canary disclosures against explicit execution contracts, with saved traces and dataset fingerprints.
+**[AgentInjectionBench](https://github.com/ppradyoth/AgentInjectionBench)** (⭐ 7) — 182 public synthetic cases: 142 attacks and 40 benign controls across 7 attack categories. Evaluate generated tool calls, arguments, and canary disclosures against explicit execution contracts, with saved traces and dataset fingerprints.
 
 **[ai-security-resources](https://github.com/ppradyoth/ai-security-resources)** (⭐ 5) — AI red-teaming tools, research, practical labs, and 7/30/100-day learning paths. Includes agent security, model scanning, standards, interview prep, and public attack taxonomies.
 
